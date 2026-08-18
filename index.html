@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FinSight turns scattered accounts into one calm, useful view of your money.">
+  <meta property="og:title" content="FinSight - See the whole story of your money">
+  <meta property="og:description" content="One calm view for spending, saving, and the decisions in between.">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f2f0e9">
+  <title>FinSight - Your money, in focus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="brand" href="#top" aria-label="FinSight home"><span class="brand-mark" aria-hidden="true">F</span>FinSight</a>
+    <div class="nav-links">
+      <a href="#product">Product</a>
+      <a href="#principles">Principles</a>
+      <a href="#pro-section">Pro Concept</a>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <span aria-hidden="true" class="theme-icon">◐</span><span class="theme-label">Dark</span>
+    </button>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="eyebrow reveal"><span class="status-dot lime"></span>A clearer relationship with money</div>
+      <h1 class="reveal">See the whole story<br>of <em>your money.</em></h1>
+      <p class="hero-copy reveal">FinSight brings spending, saving, and goals into one calm view—so your next decision starts with context, not another spreadsheet.</p>
+      <div class="hero-actions reveal">
+        <a class="button button-primary" href="#product">
+          <span>Explore the live demo</span>
+          <span class="button-arrow" aria-hidden="true">↘</span>
+        </a>
+        <span class="honest-note">No signup · Interactive prototype</span>
+      </div>
+
+      <!-- Hero instant product glimpse -->
+      <div class="hero-glimpse reveal" aria-label="Live product preview snapshot">
+        <div class="glimpse-topbar">
+          <span class="glimpse-tag"><span class="glimpse-pulse"></span> LIVE INTELLIGENCE</span>
+          <span class="glimpse-context">Active Session · ₹1,84,260 Tracked</span>
+        </div>
+        <div class="glimpse-pills">
+          <div class="glimpse-pill">
+            <span class="pill-label">Available Balance</span>
+            <strong class="pill-val">₹1,84,260</strong>
+            <span class="pill-badge positive">↗ +8.4%</span>
+          </div>
+          <div class="glimpse-pill">
+            <span class="pill-label">Monthly Spent</span>
+            <strong class="pill-val">₹38,420</strong>
+            <span class="pill-badge neutral">62% left</span>
+          </div>
+          <div class="glimpse-pill">
+            <span class="pill-label">Next Goal Pace</span>
+            <strong class="pill-val">57.5%</strong>
+            <span class="pill-badge positive">On track</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="product-section" id="product">
+      <div class="section-heading reveal">
+        <div><span class="kicker">01 / THE PRODUCT</span><h2>Your finances,<br>finally in conversation.</h2></div>
+        <p>Not a mock claim or static video. A real working prototype. Switch timeframes below to see how FinSight recalculates burn rates, trends, and goals in real time.</p>
+      </div>
+
+      <div class="dashboard-shell reveal">
+        <aside class="sidebar">
+          <div class="mini-brand"><span class="brand-mark">F</span></div>
+          <div class="side-nav" aria-hidden="true"><span class="active" title="Dashboard">⌂</span><span title="Insights">◎</span><span title="Cashflow">↗</span><span title="Settings">◇</span></div>
+          <div class="avatar" title="Logged in as Mehak">MK</div>
+        </aside>
+        <div class="dashboard-main">
+          <header class="dashboard-topbar">
+            <div><span class="sample-label">INTERACTIVE SAMPLE</span><h3>Good morning, Mehak.</h3></div>
+            <div class="view-switcher" role="group" aria-label="Dashboard time range">
+              <button type="button" class="range-button" data-range="week" aria-pressed="false">7D</button>
+              <button type="button" class="range-button active" data-range="month" aria-pressed="true">30D</button>
+              <button type="button" class="range-button" data-range="quarter" aria-pressed="false">3M</button>
+            </div>
+          </header>
+
+          <div class="dashboard-grid">
+            <article class="balance-card card">
+              <div class="card-label"><span>Available balance</span><span aria-hidden="true" class="card-dots">•••</span></div>
+              <div class="balance" data-balance>₹1,84,260</div>
+              <div class="balance-change"><span class="trend" data-trend>↗ 8.4%</span><span data-context>vs. last month</span></div>
+              <div class="chart" aria-label="Balance trend chart">
+                <div class="chart-grid"></div>
+                <svg viewBox="0 0 620 180" role="img" aria-label="An upward balance trend" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="currentColor" stop-opacity=".32"/>
+                      <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="area-path" data-area-path d="M0 155 C50 150,70 122,120 130 S190 102,235 112 S310 54,360 78 S425 62,465 72 S535 20,620 30 L620 180 L0 180Z"/>
+                  <path class="line-path" data-chart-path d="M0 155 C50 150,70 122,120 130 S190 102,235 112 S310 54,360 78 S425 62,465 72 S535 20,620 30"/>
+                  <circle class="chart-point" data-chart-point cx="620" cy="30" r="5"/>
+                </svg>
+              </div>
+            </article>
+
+            <article class="spend-card card">
+              <div class="card-label"><span data-spend-period>This month</span><span data-spend-left>62% left</span></div>
+              <div class="spend-ring" data-spend-ring style="--progress: 38">
+                <div><strong data-spend>₹38,420</strong><span>spent</span></div>
+              </div>
+              <div class="budget-line"><span data-budget-label>Monthly plan</span><strong data-budget-amount>₹1,00,000</strong></div>
+            </article>
+
+            <article class="activity-card card">
+              <div class="card-label"><span>Recent activity</span><span class="activity-context" data-activity-context>Last 30 days</span></div>
+              <div class="transaction-list" data-transactions>
+                <div class="transaction"><span class="transaction-icon">C</span><div><strong>Corner Coffee</strong><small>Today · Food & drink</small></div><b>−₹320</b></div>
+                <div class="transaction"><span class="transaction-icon warm">S</span><div><strong>Salary Credit</strong><small>12 Aug · Income</small></div><b class="positive">+₹82,000</b></div>
+                <div class="transaction"><span class="transaction-icon lilac">M</span><div><strong>Metro & Transit</strong><small>11 Aug · Transport</small></div><b>−₹1,200</b></div>
+              </div>
+            </article>
+
+            <article class="goal-card card">
+              <div class="card-label"><span data-goal-label>Next goal</span><span data-goal-tag>GOA / DEC</span></div>
+              <h4 data-goal-title>Year-end escape</h4>
+              <p data-goal-stats>₹34,500 of ₹60,000</p>
+              <div class="progress"><span data-goal-bar style="width: 57.5%"></span></div>
+              <small data-goal-message>At this pace, you’re on track.</small>
+            </article>
+          </div>
+        </div>
+      </div>
+      <p class="demo-disclaimer">Fictional demonstration data. Real FinSight models connect via read-only aggregator feeds.</p>
+    </section>
+
+    <section class="principles" id="principles">
+      <div class="section-heading reveal">
+        <div><span class="kicker">02 / BUILT DIFFERENTLY</span><h2>Less noise.<br>More knowing.</h2></div>
+        <p>FinSight is a product concept designed around a simple conviction: financial software should reduce anxiety, not add to it.</p>
+      </div>
+      <div class="principle-grid">
+        <article class="principle reveal"><span>01</span><h3>One useful view</h3><p>Balances, patterns, and goals belong together—without navigating an endless maze of banking menus.</p></article>
+        <article class="principle reveal"><span>02</span><h3>Context over alerts</h3><p>See what changed and why before being asked to make another stressful decision.</p></article>
+        <article class="principle reveal"><span>03</span><h3>Calm by design</h3><p>A considered interface that makes regular money check-ins feel manageable and satisfying.</p></article>
+      </div>
+    </section>
+
+    <section class="pro-offer" id="pro-section">
+      <div class="pro-content">
+        <div class="pro-badge reveal">✦ CONCEPT TIER</div>
+        <h2 class="pro-title reveal">FinSight <em>Pro Concept</em></h2>
+        <p class="pro-copy reveal">Exploring next-generation workflows: real-time account aggregator sync, AI spending classification, and automated burn-rate forecasts.</p>
+        <div class="pro-features reveal">
+          <div class="pro-feature"><span class="pro-icon">⚡</span><span>Instant Sync</span></div>
+          <div class="pro-feature"><span class="pro-icon">📈</span><span>Burn Forecast</span></div>
+          <div class="pro-feature"><span class="pro-icon">🧠</span><span>AI Insights</span></div>
+          <div class="pro-feature"><span class="pro-icon">📑</span><span>Tax Export</span></div>
+        </div>
+        <div class="pro-pricing reveal">
+          <div class="price-tag"><span class="currency">₹</span><span class="amount" data-price>299</span><span class="period">/month</span></div>
+          <p class="price-note">Concept pricing shown for demonstration.</p>
+        </div>
+        <button class="button button-cta" id="signup-btn" type="button">Explore Pro Concept</button>
+        <p class="pro-disclaimer">Prototype exploration · No registration or payment required</p>
+      </div>
+    </section>
+
+    <section class="closing reveal">
+      <span class="kicker">YOUR NEXT CHECK-IN</span>
+      <h2>Money is complicated.<br><em>Seeing it shouldn’t be.</em></h2>
+      <a class="button button-light" href="#product">Try the sample dashboard <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <!-- Concept Preview Modal -->
+  <div class="modal-backdrop" id="pro-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close modal">×</button>
+      <div class="modal-badge">ROADMAP &amp; ARCHITECTURE</div>
+      <h3 id="modal-title">FinSight Pro Feature Concept</h3>
+      <p class="modal-lead">FinSight is an honest frontend prototype built for the Acdyon assessment. Here is what the planned Pro tier architecture includes:</p>
+      <div class="modal-grid">
+        <div class="modal-item">
+          <div class="modal-item-icon">⚡</div>
+          <div>
+            <strong>Open Banking Aggregator</strong>
+            <p>Direct read-only connectivity to 30+ Indian banks via Account Aggregator protocol with zero credential storage.</p>
+          </div>
+        </div>
+        <div class="modal-item">
+          <div class="modal-item-icon">🧠</div>
+          <div>
+            <strong>On-Device Transaction Intelligence</strong>
+            <p>Edge-evaluated NLP classification keeps all merchant semantics and purchase patterns strictly on your machine.</p>
+          </div>
+        </div>
+        <div class="modal-item">
+          <div class="modal-item-icon">📈</div>
+          <div>
+            <strong>Predictive Burn-Rate Modeling</strong>
+            <p>Continuous statistical regression forecasting end-of-month liquidity based on recurring commitments.</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="button button-primary" id="modal-done-btn" type="button">Return to Dashboard</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <a class="brand" href="#top"><span class="brand-mark">F</span>FinSight</a>
+    <p>A frontend engineering showcase by Mehak Sharma · Transparent concept, real craft.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
